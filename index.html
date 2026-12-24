@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matīss Kalniņš</title>
+  <meta name="description" content="Software engineer with more than a decade of experience, specializing in Flutter development.">
+  <style>
+    :root {
+      --vintage-grape: #413c58;
+      --ash-grey: #a3c4bc;
+      --tea-green: #bfd7b5;
+      --cream: #e7efc5;
+      --vanilla-custard: #f2dda4;
+
+      --heading-gap: 0.75rem;
+      --section-gap: 2.5rem;
+      --item-gap: 0.5rem;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      color-scheme: dark;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--vintage-grape);
+      color: var(--cream);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+
+    a {
+      color: var(--tea-green);
+      transition: color 0.15s ease;
+    }
+
+    a:hover,
+    a:focus-visible {
+      color: var(--vanilla-custard);
+    }
+
+    ::selection {
+      background: var(--tea-green);
+      color: var(--vintage-grape);
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 6rem 1.5rem 4rem;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 0.25rem;
+      color: var(--vanilla-custard);
+      font-size: clamp(2.25rem, 6vw, 3.5rem);
+    }
+
+    h2 {
+      margin: 0 0 var(--heading-gap);
+      color: var(--vanilla-custard);
+      font-size: 0.85rem;
+      line-height: 1;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
+    .photo {
+      width: 10rem;
+      height: 10rem;
+      margin: 0.75rem 0 1rem;
+      border: 3px solid var(--tea-green);
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--ash-grey);
+      font-size: 1.15rem;
+    }
+
+    .description {
+      max-width: 32rem;
+      margin: 1rem 0 0;
+      line-height: 1.6;
+    }
+
+    section {
+      margin-top: var(--section-gap);
+    }
+
+    ul {
+      display: grid;
+      gap: var(--item-gap);
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      line-height: 1.5;
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+
+    .pill {
+      padding: 0.45rem 1.1rem;
+      border: 1px solid var(--tea-green);
+      border-radius: 999px;
+      text-decoration: none;
+      transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .pill:hover,
+    .pill:focus-visible {
+      border-color: var(--vanilla-custard);
+      background-color: rgb(242 221 164 / 0.08);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Matīss Kalniņš</h1>
+    <img class="photo" src="profile.png" alt="Matīss Kalniņš" width="160" height="160">
+    <p class="subtitle">
+      Flutter team lead at <a href="https://avy.se" target="_blank" rel="noopener noreferrer">Avy</a>
+    </p>
+    <p class="description">
+      Software engineer with more than a decade of experience, specializing in Flutter development.
+      I prioritize simplicity over complexity and value teamwork above all.
+    </p>
+
+    <section>
+      <h2>Previously</h2>
+      <ul>
+        <li>Flutter team lead at <a href="https://www.linkedin.com/company/entain-nce" target="_blank" rel="noopener noreferrer">Entain NCE</a></li>
+        <li>Senior Flutter developer at <a href="https://crowdestor.com" target="_blank" rel="noopener noreferrer">Crowdestor</a></li>
+        <li>Flutter developer at <a href="https://vardatusistemas.lv/" target="_blank" rel="noopener noreferrer">VAR Datu Sistemas</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <ul>
+        <li><a href="https://github.com/Dee9975/cc-skills-flutter" target="_blank" rel="noopener noreferrer">Scalable and simple flutter skills for the sensible developer</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Socials</h2>
+      <nav class="contact">
+        <a class="pill" href="https://linkedin.com/in/matīss-kalniņš-1721a1193" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="pill" href="https://github.com/Dee9975" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>
