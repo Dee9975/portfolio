@@ -1,0 +1,41 @@
+@use "variables" as *;
+@use "home";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: $color-bg;
+  color: $color-fg;
+  font-family: $font-stack;
+}
+
+h1,
+h2,
+h3 {
+  color: $color-heading;
+}
+
+a {
+  color: $color-link;
+  transition: color 0.15s ease;
+
+  &:hover,
+  &:focus-visible {
+    color: $color-link-hover;
+  }
+}
+
+::selection {
+  background: $color-link;
+  color: $color-bg;
+}

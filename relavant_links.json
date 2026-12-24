@@ -1,0 +1,33 @@
+{
+  "name": "Matīss Kalniņš",
+  "description": "Software engineer with more than a decade of experience, specializing in Flutter development. I prioritize simplicity over complexity and value teamwork above all.",
+  "socials": [
+    { "name": "LinkedIn", "url": "https://linkedin.com/in/matīss-kalniņš-1721a1193" },
+    { "name": "GitHub", "url": "https://github.com/Dee9975" }
+  ],
+  "email": "matisskalnins6@gmail.com",
+  "currentRole": {
+    "title": "Flutter team lead",
+    "company": { "name": "Avy", "url": "https://avy.se" }
+  },
+  "previousRoles": [
+    {
+      "title": "Flutter team lead",
+      "company": { "name": "Entain NCE", "url": "https://www.linkedin.com/company/entain-nce" }
+    },
+    {
+      "title": "Senior Flutter developer",
+      "company": { "name": "Crowdestor", "url": "https://crowdestor.com" }
+    },
+    {
+      "title": "Flutter developer",
+      "company": { "name": "VAR Datu Sistemas", "url": "https://vardatusistemas.lv/" }
+    }
+  ],
+  "projects": [
+    {
+      "name": "Scalable and simple flutter skills for the sensible developer",
+      "url": "https://github.com/Dee9975/cc-skills-flutter"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+package views
+
+import "portfolio/internal/content"
+
+templ Home(profile content.Profile) {
+	<section class="home">
+		<h1>{ profile.Name }</h1>
+		<p class="subtitle">
+			@roleLine(profile.CurrentRole)
+		</p>
+		<p class="description">{ profile.Description }</p>
+		<div class="lists">
+			<section>
+				<h2>Previously</h2>
+				<ul>
+					for _, role := range profile.PreviousRoles {
+						<li>
+							@roleLine(role)
+						</li>
+					}
+				</ul>
+			</section>
+			<section>
+				<h2>Projects</h2>
+				<ul>
+					for _, project := range profile.Projects {
+						<li>
+							@externalLink(project, "")
+						</li>
+					}
+				</ul>
+			</section>
+		</div>
+		<section class="socials">
+			<h2>Socials</h2>
+			<nav class="contact">
+				@contactLinks(profile, "pill")
+			</nav>
+		</section>
+	</section>
+}

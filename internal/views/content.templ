@@ -1,0 +1,21 @@
+package views
+
+import "portfolio/internal/content"
+
+templ externalLink(target content.Link, class string) {
+	<a class={ class } href={ templ.SafeURL(target.URL) } target="_blank" rel="noopener noreferrer">{ target.Name }</a>
+}
+
+templ contactLinks(profile content.Profile, class string) {
+	for _, social := range profile.Socials {
+		@externalLink(social, class)
+	}
+	if profile.Email != "" {
+		@obfuscatedEmailLink(profile.Email, class)
+	}
+}
+
+templ roleLine(role content.Role) {
+	{ role.Title } at 
+	@externalLink(role.Company, "")
+}

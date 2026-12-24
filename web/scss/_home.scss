@@ -1,0 +1,80 @@
+@use "variables" as *;
+
+$heading-gap: 0.75rem;
+$section-gap: 2.5rem;
+$item-gap: 0.5rem;
+
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 6rem 1.5rem 4rem;
+  text-align: center;
+
+  h1 {
+    margin-bottom: 0.25rem;
+    font-size: clamp(2.25rem, 6vw, 3.5rem);
+  }
+
+  .subtitle {
+    margin: 0;
+    color: $color-muted;
+    font-size: 1.15rem;
+  }
+
+  .description {
+    max-width: 32rem;
+    margin: 1rem 0 0;
+    line-height: 1.6;
+  }
+
+  .contact {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+  }
+
+  .socials {
+    margin-top: $section-gap;
+  }
+
+  .pill {
+    padding: 0.45rem 1.1rem;
+    border: 1px solid $color-link;
+    border-radius: 999px;
+    text-decoration: none;
+    transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+
+    &:hover,
+    &:focus-visible {
+      border-color: $color-link-hover;
+      background-color: rgba($color-link-hover, 0.08);
+    }
+  }
+
+  .lists {
+    display: grid;
+    gap: $section-gap;
+    margin-top: $section-gap;
+  }
+
+  h2 {
+    margin: 0 0 $heading-gap;
+    line-height: 1;
+    font-size: 0.85rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+
+  ul {
+    display: grid;
+    gap: $item-gap;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    line-height: 1.5;
+  }
+}
